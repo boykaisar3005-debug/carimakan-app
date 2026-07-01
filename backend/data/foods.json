@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "name": "Nasi Goreng Spesial",
+    "category": "Makanan Utama",
+    "price": 30000,
+    "rating": 4.8,
+    "image": "/images/nasi-goreng.jpg",
+    "description": "Nasi goreng rumahan dengan bumbu rempah pilihan, telur mata sapi, ayam suwir, dan taburan bawang goreng renyah. Resep andalan dapur kami yang selalu jadi favorit pelanggan.",
+    "ingredients": [
+      "Nasi putih 1 porsi",
+      "Telur ayam 1 butir",
+      "Ayam suwir 50g",
+      "Kecap manis",
+      "Bawang merah & bawang putih",
+      "Cabai rawit",
+      "Kerupuk & acar timun"
+    ],
+    "isAvailable": true,
+    "isRecommended": true
+  },
+  {
+    "id": 2,
+    "name": "Sate Ayam Madura",
+    "category": "Makanan Utama",
+    "price": 28000,
+    "rating": 4.7,
+    "image": "/images/sate-ayam.jpg",
+    "description": "Sate ayam empuk dibakar di atas bara arang, disajikan dengan bumbu kacang kental khas Madura dan lontong hangat.",
+    "ingredients": [
+      "Daging ayam 10 tusuk",
+      "Bumbu kacang",
+      "Kecap manis",
+      "Lontong",
+      "Bawang merah & jeruk limau"
+    ],
+    "isAvailable": true,
+    "isRecommended": true
+  },
+  {
+    "id": 3,
+    "name": "Gado-Gado",
+    "category": "Makanan Utama",
+    "price": 20000,
+    "rating": 4.5,
+    "image": "/images/gado-gado.jpg",
+    "description": "Sayuran segar rebus dengan siraman bumbu kacang khas, dilengkapi lontong, tahu, tempe, dan kerupuk.",
+    "ingredients": [
+      "Kangkung & tauge",
+      "Tahu & tempe goreng",
+      "Telur rebus",
+      "Bumbu kacang",
+      "Lontong & kerupuk"
+    ],
+    "isAvailable": true,
+    "isRecommended": false
+  },
+  {
+    "id": 4,
+    "name": "Mie Ayam Bakso",
+    "category": "Makanan Utama",
+    "price": 25000,
+    "rating": 4.6,
+    "image": "/images/mie-ayam.jpg",
+    "description": "Mie ayam dengan topping ayam cincang manis, bakso sapi homemade, dan pangsit goreng renyah.",
+    "ingredients": [
+      "Mie telur",
+      "Ayam cincang",
+      "Bakso sapi 3 butir",
+      "Pangsit goreng",
+      "Sawi hijau"
+    ],
+    "isAvailable": true,
+    "isRecommended": true
+  },
+  {
+    "id": 5,
+    "name": "Martabak Telur",
+    "category": "Cemilan",
+    "price": 30000,
+    "rating": 4.4,
+    "image": "/images/martabak-telur.jpg",
+    "description": "Martabak telur tebal berisi telur, daging cincang, dan daun bawang, digoreng hingga garing keemasan.",
+    "ingredients": [
+      "Kulit martabak",
+      "Telur bebek/ayam",
+      "Daging cincang",
+      "Daun bawang",
+      "Bawang bombay"
+    ],
+    "isAvailable": true,
+    "isRecommended": false
+  },
+  {
+    "id": 6,
+    "name": "Ayam Geprek",
+    "category": "Makanan Utama",
+    "price": 20000,
+    "rating": 4.7,
+    "image": "/images/ayam-geprek.jpg",
+    "description": "Ayam goreng crispy yang digeprek bersama sambal bawang super pedas, disajikan dengan nasi hangat dan lalapan.",
+    "ingredients": [
+      "Ayam fillet crispy",
+      "Sambal bawang",
+      "Nasi putih",
+      "Timun & kemangi"
+    ],
+    "isAvailable": true,
+    "isRecommended": true
+  },
+  {
+    "id": 7,
+    "name": "Es Teh Manis",
+    "category": "Minuman",
+    "price": 8000,
+    "rating": 4.3,
+    "image": "/images/es-teh.jpg",
+    "description": "Teh manis dingin segar, teman setia menikmati makanan pedas khas Nusantara.",
+    "ingredients": [
+      "Teh seduh",
+      "Gula",
+      "Es batu"
+    ],
+    "isAvailable": true,
+    "isRecommended": false
+  },
+  {
+    "id": 8,
+    "name": "Es Jeruk Segar",
+    "category": "Minuman",
+    "price": 10000,
+    "rating": 4.4,
+    "image": "/images/es-jeruk.jpg",
+    "description": "Perasan jeruk asli tanpa pengawet, disajikan dingin menyegarkan.",
+    "ingredients": [
+      "Jeruk peras segar",
+      "Gula",
+      "Es batu"
+    ],
+    "isAvailable": true,
+    "isRecommended": false
+  }
+]
